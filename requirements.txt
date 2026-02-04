@@ -1,0 +1,6 @@
+apache-airflow[postgres,amazon]==2.8.0
+apache-airflow-providers-telegram>=4.0.0
+pandas>=2.0.0
+pyarrow>=14.0.0
+boto3>=1.34.0
+psycopg2-binary>=2.9.0
